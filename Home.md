@@ -3,8 +3,6 @@
 Welcome to the gowitness Wiki!
 
 ## Table of Contents
-
-## Table of Contents
 - [Home](Home)
 - [Screenshots](Screenshots)
 - [Features](Features)
