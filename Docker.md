@@ -42,3 +42,11 @@ docker run --rm -v $(pwd):/data -p7171:7171 leonjza/gowitness gowitness report s
 ```
 
 This command should be run in the directory where the `gowitness.sqlite3` and `screenshots/` file and directory lives. Of course, if you customised those in the screenshotting phase, you would need to update the paths accordingly.
+
+## accessing files / scans in the container
+
+If you have an nmap file or a targets list you would like to access in the container, using the volume mount to /data means the gowitness binary in the container will find your files there. For example:
+
+```bash
+docker run --rm -v $(pwd):/data -p7171:7171 leonjza/gowitness gowitness nmap -f /data/nmap.xml
+```
