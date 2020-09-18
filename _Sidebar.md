@@ -8,3 +8,4 @@
 ## Guides
 - [Installation](Installation)
 - [Docker](Docker)
+- [Usage](Usage)
