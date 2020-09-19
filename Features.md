@@ -3,7 +3,7 @@ The primary of purpose that gowitness serves is to take screenshots of websites,
 * Taking a single screenshot with the `single` command
 * Scanning a network CIDR (or many) with the `scan` command
 * Parsing an Nmap file for target information with the `nmap` command
-* Accepting URL's submitted via a web service with the `server` command
+* Accepting URL's submitted via a web service with the `server` command (perfect for integration with other tools)
 * Taking screenshots from a text file (or read via stdin) with the `file` command
 
 In addition, gowitness can be configured in many ways.
