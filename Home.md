@@ -1,4 +1,4 @@
-![](https://github.com/sensepost/gowitness/blob/master/images/gowitness-logo.png)
+# 🔍 gowitness
 
 Welcome to the gowitness Wiki!
 
