@@ -1,8 +1,14 @@
 ## installation
 
-A docker image is available on Dockerhub. You can get it by running:
+A docker image is available on Dockerhub and Github Container Registry. You can get it by running either:
 
 * `docker pull leonjza/gowitness`
+
+or
+
+* `docker pull ghcr.io/sensepost/gowitness:latest`
+
+Depending on the image you choose, you may need to replace the `leonjza/gowitness` in the steps below with `ghcr.io/sensepost/gowitness:latest`.
 
 
 ## usage
