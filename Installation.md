@@ -44,7 +44,7 @@ Use "gowitness [command] --help" for more information about a command.
 
 The `Makefile` contains a number of targets to help you build gowitness from source. The general flow to build is:
 
-* Ensure that you have at least golang version 1.13.
+* Ensure that you have at least golang version 1.16.
 * Ensure that you have the relevant toolchain installed if you want to cross-compile. (The `Makefile` uses docker containers to achieve this for release builds)
 * Clone this repository and `cd` into it.
 * Build binaries with the `make` command. You can specify a specific target for `make`, such as `make linux` too.
