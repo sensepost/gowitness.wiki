@@ -1,5 +1,7 @@
 Installing gowitness is really easy, and you have a few options to do so.
 
+After installing [Google Chrome](https://www.google.com/chrome/) for your Operating System:
+
 * If you have your Golang binary path in your $PATH, use `go get -u github.com/sensepost/gowitness`. Use `go install github.com/sensepost/gowitness@latest` if you have Golang 1.17+
 * Download prebuilt binaries from the [releases](https://github.com/sensepost/gowitness/releases) page.
 * Compiling from source.
