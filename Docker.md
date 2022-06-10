@@ -56,3 +56,7 @@ If you have an nmap file or a targets list you would like to access in the conta
 ```bash
 docker run --rm -v $(pwd):/data -p7171:7171 leonjza/gowitness gowitness nmap -f /data/nmap.xml
 ```
+
+## docker-compose
+
+An example `docker-compose.yml` file is provided [here](https://github.com/sensepost/gowitness/blob/master/docker-compose.yml) which is configured with Traefik to have authentication enabled in front of the report server. This way you could expose the server to a wider network to consume.
