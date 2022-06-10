@@ -1,0 +1,1 @@
+An API is available for programatic access to the database and or to trigger screenshots.
