@@ -223,9 +223,10 @@ curl -X POST http://localhost:7171/api/screenshot --data '{"url": "https://googl
 curl -X POST http://localhost:7171/api/screenshot --data '{"url": "https://google.com", "oneshot": "false"}'
 ```
 
-Example response:
+Example response (will only return json if `oneshot` was `false`. otherwise a png image will be returned):
 
 ```json
-# will only return json if `oneshot` was `false`. otherwise a png image will be returned
-{"status":"created"}
+{
+  "status": "created"
+}
 ```
