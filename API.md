@@ -6,10 +6,10 @@ An API is available for programatic access to the database and or to trigger scr
 
 An up to date reference on the API endpoints available can be found in the source code [here](https://github.com/sensepost/gowitness/blob/453a0fcfa2868c6498b1d3fb55559de456a01528/cmd/server.go#L112) and [here](https://github.com/sensepost/gowitness/blob/453a0fcfa2868c6498b1d3fb55559de456a01528/cmd/server.go#L522).
 
-- GET `/list`
-- GET `/detail/:id`
-- GET `/detail/:id/screenshot`
-- POST `/screenshot`
+- GET `/list` [detail](#get-list)
+- GET `/detail/:id` [detail](#get-detail)
+- GET `/detail/:id/screenshot` [detail](#get-screenshot)
+- POST `/screenshot` [detail](#take-a-screenshot)
 
 ### get list
 
