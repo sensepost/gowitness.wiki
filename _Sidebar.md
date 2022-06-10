@@ -4,7 +4,7 @@
 - [Home](Home)
 - [Screenshots](Screenshots)
 - [Features](Features)
-- [API[(API)
+- [API](API)
 
 ## Guides
 - [Installation](Installation)
