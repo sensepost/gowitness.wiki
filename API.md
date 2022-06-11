@@ -1,4 +1,4 @@
-An API is available for programatic access to the database and or to trigger screenshots. To access the API, the web interface needs to be started. This can be done with `gowitness server`. Use the `--help` flag to learn how to set an alternate listen port / address.
+An API is available for programmatic access to the database and or to trigger screenshots. To access the API, the web interface needs to be started. This can be done with `gowitness server`. Use the `--help` flag to learn how to set an alternate listen port / address.
 
 **Note:** gowitness was built with the idea that the reporting server will only be served on localhost, and as such has no authentication mechanism built in. If you want to expose the API server to a wider network then it is *highly* encouraged that you place authentication in front of the server. An example of how to do that using [Traefik](https://traefik.io/) is available [here](https://github.com/sensepost/gowitness/blob/master/docker-compose.yml).
 
