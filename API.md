@@ -202,12 +202,16 @@ Binary data to be saved to a file.
 
 - HTTP Verb: `POST`
 - Endpoint: `/screenshot`
-- Parameters: A post body containing the URL to be processed and a flag if the screenshot should be returned. Post body example:
+- Parameters: A post body containing the URL to be processed and a flag if the screenshot should be returned. Optionally you may specify additional headers to send along with the screenshot request. Post body example:
 
 ```json
 {
   "url": "https://google.com",
-  "oneshot": false
+  "oneshot": false,
+  "headers" : [
+    "foo: bar",
+    "baz: foo"
+  ]
 }
 ```
 
@@ -221,6 +225,9 @@ curl -X POST http://localhost:7171/api/screenshot --data '{"url": "https://googl
 
 # request a screenshot to be processed in the background
 curl -X POST http://localhost:7171/api/screenshot --data '{"url": "https://google.com", "oneshot": "false"}'
+
+# request a screenshot to be processed in the background, with extra headers
+curl -X POST http://localhost:7171/api/screenshot --data '{"url":"<url>", "oneshot": "false", "headers": ["foo: bar", "baz: foo"]}'
 ```
 
 Example response (will only return json if `oneshot` was `false`. otherwise a png image will be returned):
