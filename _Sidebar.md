@@ -9,3 +9,4 @@
 - [Installation](Installation)
 - [Docker](Docker)
 - [Usage](Usage)
+- [Report Server](Report-Server)
