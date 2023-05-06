@@ -2,7 +2,7 @@ Installing gowitness is really easy, and you have a few options to do so.
 
 After installing [Google Chrome](https://www.google.com/chrome/) or [Chromium](https://www.chromium.org/Home/) for your Operating System:
 
-* If you have your Golang binary path in your $PATH, use `go get -u github.com/sensepost/gowitness`. Use `go install github.com/sensepost/gowitness@latest` if you have Golang 1.17+
+* Use `go install github.com/sensepost/gowitness@latest` if you have the `go` binary in your `$PATH`
 * Download prebuilt binaries from the [releases](https://github.com/sensepost/gowitness/releases) page.
 * Compiling from source.
 * Via [docker](Docker).
@@ -46,7 +46,7 @@ Use "gowitness [command] --help" for more information about a command.
 
 The `Makefile` contains a number of targets to help you build gowitness from source. The general flow to build is:
 
-* Ensure that you have at least golang version 1.16.
+* Ensure that you have at least Golang version 1.17.
 * Ensure that you have the relevant toolchain installed if you want to cross-compile. (The `Makefile` uses docker containers to achieve this for release builds)
 * Clone this repository and `cd` into it.
 * Build binaries with the `make` command. You can specify a specific target for `make`, such as `make linux` too.
