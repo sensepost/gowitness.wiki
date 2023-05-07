@@ -9,6 +9,7 @@ An up to date reference on the API endpoints available can be found in the sourc
 - GET `/list` [detail](#get-list)
 - GET `/detail/:id` [detail](#get-detail)
 - GET `/detail/:id/screenshot` [detail](#get-screenshot)
+- GET `/search` [detail](#search)
 - POST `/screenshot` [detail](#take-a-screenshot)
 
 ## get list
@@ -196,6 +197,138 @@ Example Response:
 
 ```json
 Binary data to be saved to a file.
+```
+
+## search
+
+- HTTP Verb: `GET`
+- Endpoint: `/search`
+- Parameters: `q` is the value to search for
+
+Searches the database for data that contains the query specified in the `q` parameter. This endpoint can be quite verbose as it includes the DOM, all of console logs, network logs, headers and TLS information that could be saved.
+
+Example call:
+
+```bash
+curl localhost:7171/api/search?q=bing.com
+```
+
+Example Response:
+
+```json
+{
+  "ID": 2,
+  "CreatedAt": "2022-06-10T15:48:48.411458+02:00",
+  "UpdatedAt": "2022-06-10T15:48:48.558231+02:00",
+  "DeletedAt": null,
+  "URL": "https://bing.com",
+  "FinalURL": "https://www.bing.com:443/?toWww=1&redig=DB01213BD54C426785DF89E5C3DAFFCF",
+  "ResponseCode": 200,
+  "ResponseReason": "200 OK",
+  "Proto": "HTTP/1.1",
+  "ContentLength": -1,
+  "Title": "Bing",
+  "Filename": "https-bing.com.png",
+  "IsPDF": false,
+  "PerceptionHash": "p:9bcb1df47430308f",
+  "DOM": "<html></html>",
+  "TLS": {
+    "ID": 2,
+    "CreatedAt": "2022-06-10T15:48:48.412845+02:00",
+    "UpdatedAt": "2022-06-10T15:48:48.412845+02:00",
+    "DeletedAt": null,
+    "URLID": 2,
+    "Version": 771,
+    "ServerName": "www.bing.com",
+    "TLSCertificates": [
+      {
+        "ID": 3,
+        "CreatedAt": "2022-06-10T15:48:48.413079+02:00",
+        "UpdatedAt": "2022-06-10T15:48:48.413079+02:00",
+        "DeletedAt": null,
+        "TLSID": 2,
+        "Raw": null,
+        "DNSNames": [
+          {
+            "ID": 8,
+            "CreatedAt": "2022-06-10T15:48:48.413468+02:00",
+            "UpdatedAt": "2022-06-10T15:48:48.413468+02:00",
+            "DeletedAt": null,
+            "TLSCertificateID": 3,
+            "Name": "www.bing.com"
+          }
+        ]
+      }
+    ]
+  },
+  "Headers": [
+    {
+      "ID": 9,
+      "CreatedAt": "2022-06-10T15:48:48.414665+02:00",
+      "UpdatedAt": "2022-06-10T15:48:48.414665+02:00",
+      "DeletedAt": null,
+      "URLID": 2,
+      "Key": "P3p",
+      "Value": "CP=\"NON UNI COM NAV STA LOC CURa DEVa PSAa PSDa OUR IND\""
+    },
+    {
+      "ID": 10,
+      "CreatedAt": "2022-06-10T15:48:48.414665+02:00",
+      "UpdatedAt": "2022-06-10T15:48:48.414665+02:00",
+      "DeletedAt": null,
+      "URLID": 2,
+      "Key": "Set-Cookie",
+      "Value": "SUID=M;"
+    }
+  ],
+  "Technologies": [
+    {
+      "ID": 20,
+      "CreatedAt": "2022-06-10T15:49:30.410426+02:00",
+      "UpdatedAt": "2022-06-10T15:49:30.410426+02:00",
+      "DeletedAt": null,
+      "URLID": 52,
+      "Value": "Google Font API"
+    },
+    {
+      "ID": 21,
+      "CreatedAt": "2022-06-10T15:49:30.410426+02:00",
+      "UpdatedAt": "2022-06-10T15:49:30.410426+02:00",
+      "DeletedAt": null,
+      "URLID": 52,
+      "Value": "React"
+    }
+  ],
+  "Console": [
+    {
+      "ID": 92,
+      "CreatedAt": "2022-06-10T15:49:30.410989+02:00",
+      "UpdatedAt": "2022-06-10T15:49:30.410989+02:00",
+      "DeletedAt": null,
+      "URLID": 52,
+      "Time": "0001-01-01T00:00:00Z",
+      "Type": "console.error",
+      "Value": "\"[GSI_LOGGER]: Check credential status returns invalid response.\""
+    }
+  ],
+  "Network": [
+    {
+      "ID": 4306,
+      "CreatedAt": "2022-06-10T15:49:30.412363+02:00",
+      "UpdatedAt": "2022-06-10T15:49:30.412363+02:00",
+      "DeletedAt": null,
+      "URLID": 52,
+      "RequestID": "88745.136",
+      "RequestType": 0,
+      "StatusCode": 0,
+      "URL": "https://url.com",
+      "FinalURL": "",
+      "IP": "",
+      "Time": "2022-06-10T06:51:21.013651999+02:00",
+      "Error": "net::ERR_CONNECTION_REFUSED"
+    },
+  ]
+}
 ```
 
 ## take a screenshot
