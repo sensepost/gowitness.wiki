@@ -1,6 +1,6 @@
 Once data collection is complete, an interactive report server can be started to work through all of the collected data. This can be done with the `gowitness server` command, which will open port 7171 on localhost, exposing a web interface.
 
-The report server contains both a Web interface as well as an API for some automation. API documentation can be found [here](https://github.com/sensepost/gowitness/wiki/API).
+The report server contains both a Web interface as well as an API for some automation. API documentation can be found by browsing to the `/swagger` endpoint on your server.
 
 # exposing the report server
 
@@ -17,7 +17,7 @@ services:
   gowitness:
     image: ghcr.io/sensepost/gowitness:latest
     restart: unless-stopped
-    command: gowitness server --address 0.0.0.0:7171 --base-path /gowitness
+    command: gowitness report server --host 0.0.0.0 --screenshot-path /data/screenshots --db-uri sqlite:///data/gowitness.sqlite3
     volumes:
       - ./gowitness.sqlite3:/data/gowitness.sqlite3
       - ./screenshots:/data/screenshots
