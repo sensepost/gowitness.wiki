@@ -37,7 +37,7 @@ This will create a `gowitness.sqlite3` database and a `screenshots/` directory i
 The gowitness report server by default listens on localhost on port 7171. In the docker world, this server needs to be told to listen on all interfaces, and then a mapping needs to be added to expose that port to your host. This can be done with:
 
 ```bash
-docker run --rm -v $(pwd):/data -p7171:7171 ghcr.io/sensepost/gowitness gowitness report serve --host 0.0.0.0 --port 7171
+docker run --rm -v $(pwd):/data -p7171:7171 ghcr.io/sensepost/gowitness gowitness report server --host 0.0.0.0 --port 7171
 ```
 
 This command should be run in the directory where the `gowitness.sqlite3` and `screenshots/` file and directory lives. Of course, if you customised those in the screenshotting phase, you would need to update the paths accordingly.
