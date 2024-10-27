@@ -24,4 +24,4 @@ $ gowitness single --destination ~/screenshots -o twitter.png https://twitter.co
 * screenshot a single website `gowitness single https://www.google.com/`
 * screenshot a cidr using 20 threads `gowitness scan --cidr 192.168.0.0/24 --threads 20`
 * screenshot open http services from an namp file `gowitness nmap -f nmap.xml --open --service-contains http`
-* run the report server `gowitness report serve`
+* run the report server `gowitness report server`
